@@ -1,0 +1,82 @@
+[
+  {
+    "id": "vaultly_pas_clean",
+    "description": "Vaultly landing page — PAS, no banned words, tight and specific",
+    "expected_min_score": 6.5,
+    "brief": {
+      "product_name": "Vaultly",
+      "product_description": "A password manager built for solo founders — syncs everywhere, zero setup.",
+      "target_audience": "Solo founders aged 25-40 who juggle 10+ SaaS tools.",
+      "primary_goal": "Drive free trial sign-ups.",
+      "key_benefits": ["Zero setup", "Cross-device sync", "No IT required"],
+      "unique_selling_points": ["Flat pricing for solos", "No team billing"],
+      "competitors": ["1Password", "LastPass"],
+      "content_type": "landing_page",
+      "tone": "conversational",
+      "word_count_target": 200,
+      "is_complete": true,
+      "missing_fields": []
+    },
+    "content": "[Problem]\nYou reset your Notion password three times last week. Your Figma password twice the week before. That's not bad memory — that's a broken system.\n\n[Agitate]\nEvery reset costs you 23 minutes of broken focus. Across a year, that's four full working days gone — not to building, not to customers, but to typing @#$% into a password box.\n\n[Solution]\nVaultly sets up in 30 seconds, syncs to every device you own, and never asks you to reset again. No IT department. No team plan. Flat rate for founders who work alone.\n\n[CTA]\nStart free — no card, no contract. Takes 30 seconds."
+  },
+  {
+    "id": "vaultly_pas_dirty",
+    "description": "Vaultly landing page — same brief but riddled with banned AI words",
+    "expected_min_score": 0.0,
+    "brief": {
+      "product_name": "Vaultly",
+      "product_description": "A password manager built for solo founders — syncs everywhere, zero setup.",
+      "target_audience": "Solo founders aged 25-40 who juggle 10+ SaaS tools.",
+      "primary_goal": "Drive free trial sign-ups.",
+      "key_benefits": ["Zero setup", "Cross-device sync", "No IT required"],
+      "unique_selling_points": ["Flat pricing for solos", "No team billing"],
+      "competitors": ["1Password", "LastPass"],
+      "content_type": "landing_page",
+      "tone": "conversational",
+      "word_count_target": 200,
+      "is_complete": true,
+      "missing_fields": []
+    },
+    "content": "In today's fast-paced world, leverage our seamless, robust ecosystem to unlock your full potential. Vaultly's cutting-edge, holistic platform empowers entrepreneurs to revolutionize their workflow through innovative, paradigm-shifting synergy. Our transformative solution streamlines the entire password management lifecycle, delivering best-in-class security for forward-thinking founders. Sign up and elevate your business today."
+  },
+  {
+    "id": "arcflow_pas_devops",
+    "description": "Arcflow DevOps landing page — PAS, strong hook, specific proof points",
+    "expected_min_score": 7.0,
+    "brief": {
+      "product_name": "Arcflow",
+      "product_description": "Incident response tool that pinpoints failures to the exact commit and deploy.",
+      "target_audience": "SRE leads and engineering managers at Series-A to Series-C companies.",
+      "primary_goal": "Book a demo call.",
+      "key_benefits": ["70% faster incident resolution", "Pinpoints the exact commit", "Cuts 2 AM pages by half"],
+      "unique_selling_points": ["Correlates deploys and errors automatically", "No instrumentation required"],
+      "competitors": ["PagerDuty", "Datadog"],
+      "content_type": "landing_page",
+      "tone": "professional",
+      "word_count_target": 250,
+      "is_complete": true,
+      "missing_fields": []
+    },
+    "content": "Your pipeline fails at 2 AM. Your on-call engineer fixes it at 3. By Friday, the same failure reappears.\n\nThat's not a DevOps problem. That's a visibility problem.\n\nArcflow surfaces the exact line, the exact deploy, and the exact commit — before your customers notice. Most teams cut incident response time by 70% in the first two weeks.\n\nBook a 20-minute demo. We'll show you your last five incidents in the first five minutes."
+  },
+  {
+    "id": "hiretrack_bab_hrtech",
+    "description": "HireTrack Before-After-Bridge email — specific, numbers-driven",
+    "expected_min_score": 6.5,
+    "brief": {
+      "product_name": "HireSignal",
+      "product_description": "Recruiting software that eliminates candidate ghosting by surfacing real-time intent signals.",
+      "target_audience": "Heads of Talent at 50-500 person companies.",
+      "primary_goal": "Drive free trial sign-ups.",
+      "key_benefits": ["Real-time candidate intent signals", "48-hour offer cycle vs 14-day industry average", "Reduces ghosting by 60%"],
+      "unique_selling_points": ["Intent signal before candidate goes silent", "No ATS integration required"],
+      "competitors": ["Greenhouse", "Lever"],
+      "content_type": "email",
+      "tone": "professional",
+      "word_count_target": 180,
+      "is_complete": true,
+      "missing_fields": []
+    },
+    "content": "Before: Your best candidate completes three rounds, passes the technical screen, and goes silent. You find out two weeks later they took a competing offer the same morning you sent the final-round invite.\n\nAfter: You know where every candidate stands, in real time. Offers go out in 48 hours, not 14 days.\n\nHireSignal eliminates the decision latency that loses top-quartile candidates. The average team cuts time-to-offer by 11 days.\n\nStart your free trial — no ATS setup required."
+  }
+]

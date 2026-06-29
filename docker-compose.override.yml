@@ -1,0 +1,27 @@
+# Development overrides — automatically merged by `docker compose up`.
+# In production (on the VPS) do NOT copy this file; use only docker-compose.yml.
+services:
+  traefik:
+    profiles: ["prod"]   # exclude from default `docker compose up` in dev
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"      # expose directly without Traefik in dev
+    environment:
+      ENV: "development"
+      LOG_LEVEL: "debug"
+    labels: []           # strip Traefik labels in dev
+    command: >
+      sh -c "alembic upgrade head &&
+             uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"
+
+  db:
+    ports:
+      - "5432:5432"      # expose Postgres locally for inspection
+
+  qdrant:
+    ports:
+      - "6333:6333"      # expose Qdrant REST UI locally

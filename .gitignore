@@ -1,0 +1,41 @@
+# ───── Secrets & local config ─────
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# ───── Local database ─────
+*.db
+*.sqlite
+*.sqlite3
+copyforge.db
+
+# ───── Python ─────
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# ───── Node / Next.js (frontend) ─────
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+npm-debug.log*
+yarn-error.log*
+
+# ───── OS / Editor ─────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+
+# ───── Logs ─────
+*.log

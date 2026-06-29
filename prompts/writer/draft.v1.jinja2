@@ -1,0 +1,179 @@
+{% include '_partials/copywriter_persona.jinja2' %}
+
+{% include '_partials/anti_ai_smell.jinja2' %}
+
+WRITING ASSIGNMENT
+==================
+
+Read every section below before writing a single word. The best copy comes from
+understanding the whole picture first.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+THE BRIEF
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Product:         {{ brief.product_name }}
+Content type:    {{ brief.content_type }}
+Tone:            {{ brief.tone }}
+Primary goal:    {{ brief.primary_goal }}
+Target audience: {{ brief.target_audience }}
+{% if brief.word_count_target %}
+Word count:      {{ brief.word_count_target }} words (treat as a hard cap)
+{% endif %}
+
+What this product does:
+{{ brief.product_description }}
+
+Key benefits (what the user actually gets — not features):
+{% for benefit in brief.key_benefits %}
+• {{ benefit }}
+{% endfor %}
+
+Unique selling points (why this over every alternative):
+{% for usp in brief.unique_selling_points %}
+• {{ usp }}
+{% endfor %}
+{% if brief.competitors %}
+
+Competitive context (assume the reader has seen these names):
+{% for comp in brief.competitors %}
+• {{ comp }}
+{% endfor %}
+{% endif %}
+{% if brief.extra_notes %}
+
+Additional constraints and brand rules:
+{{ brief.extra_notes }}
+{% endif %}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STRATEGIC BLUEPRINT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Framework: {{ blueprint.chosen_framework }}
+Why this framework was chosen:
+{{ blueprint.rationale }}
+
+The big idea (the one concept everything else hangs on):
+{{ blueprint.big_idea }}
+
+Emotional angle (what the reader should feel by the end):
+{{ blueprint.emotional_angle }}
+
+The objection you must defuse before the CTA:
+{{ blueprint.target_objection_to_crush }}
+
+CTA strategy:
+{{ blueprint.cta_strategy }}
+
+Section-by-section plan — follow this structure in order:
+{% for item in blueprint.section_plan %}
+{{ loop.index }}. [{{ item.section }}]
+   Intent:       {{ item.intent }}
+   Key message:  {{ item.key_message }}
+{% endfor %}
+{% if content_spec %}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CONTENT-TYPE SPECIFICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Output format:  {{ content_spec.output_format }}
+Length target:  {{ content_spec.length_guidance }}
+
+Required sections — write them in this exact order using [Section Name] labels:
+{% for section in content_spec.typical_sections %}
+{{ loop.index }}. [{{ section }}]
+{% endfor %}
+
+Format rules:
+{% for rule in content_spec.structural_rules %}
+• {{ rule }}
+{% endfor %}
+
+{{ content_spec.type_specific_instructions }}
+{% if content_spec.variant_sections %}
+
+VARIANT SECTIONS — produce these labeled blocks before the main body:
+{% for vs in content_spec.variant_sections %}
+  [{{ vs }}] — write your {{ vs }} content here (keep it short and punchy)
+{% endfor %}
+The text in each variant section will be extracted separately for A/B testing or
+multi-option delivery. Write them first, then continue with the remaining body sections.
+{% endif %}
+{% endif %}
+{% if framework_entry %}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FRAMEWORK GUIDE — {{ framework_entry.full_name }}
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+What each step must accomplish. Use these descriptions to write — not just to label.
+{% for step in framework_entry.structure %}
+[{{ step.step }}]
+{{ step.description }}
+{% endfor %}
+Pattern example (study the structure, never the words):
+{{ framework_entry.mini_example }}
+{% endif %}
+{% if brand_voice %}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BRAND VOICE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Brand:          {{ brand_voice.brand_name }}
+Personality:    {{ brand_voice.personality_traits | join(' · ') }}
+Reading level:  {{ brand_voice.reading_level }}
+{% if brand_voice.tagline %}
+Tagline:        "{{ brand_voice.tagline }}"
+{% endif %}
+
+USE these words and expressions (they signal on-brand):
+{{ brand_voice.vocabulary_do | join(', ') }}
+
+NEVER USE these words and expressions (they break the brand):
+{{ brand_voice.vocabulary_dont | join(', ') }}
+
+Reference sentences — study the rhythm, sentence length, and register:
+{% for sentence in brand_voice.sample_sentences %}
+  "{{ sentence }}"
+{% endfor %}
+{% endif %}
+{% if swipe_examples %}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SWIPE FILE — STYLE AND QUALITY REFERENCE ONLY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+These examples are here for pacing, rhythm, sentence-length patterns, and structural
+technique ONLY. Do not reproduce their words, phrases, sentences, product claims, or
+statistics — even partially. Reproducing swipe content makes the draft fail regardless
+of its other qualities.
+
+Study what makes each example land at a craft level, then bring that energy — not those
+words — into copy that is written entirely for {{ brief.product_name }}.
+
+{% for example in swipe_examples %}
+────────────────────────────────────────
+{{ example }}
+────────────────────────────────────────
+{% endfor %}
+{% endif %}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OUTPUT INSTRUCTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Write the copy now. Follow these rules exactly:
+
+1. Write each section in the order given in the Section Plan.
+2. Label each section with its name in square brackets: [Hero Headline], [Subheadline], etc.
+3. Your first sentence — the very first — must arrest attention without warm-up.
+4. Hit the tone and reading level specified. If the tone is Conversational, write how
+   a sharp human talks, not how a chatbot summarises.
+5. Defuse the identified objection naturally within the body — do not call it out directly.
+6. Close with a CTA that is specific, credible, and consistent with the strategy above.
+7. Stay within the word count target if one is set. Tighter is better.
+
+Do not explain your choices. Do not add commentary or preamble. Write the copy.

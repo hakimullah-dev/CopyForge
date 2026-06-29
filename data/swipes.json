@@ -1,0 +1,82 @@
+[
+  {
+    "text": "Your pipeline fails at 2 AM. Your on-call engineer fixes it at 3. By Friday, the same failure reappears.\n\nThat's not a devops problem. That's a visibility problem.\n\nArcflow surfaces the exact line, the exact deploy, and the exact commit — before your customers notice. Most teams cut incident response time by 70% in the first two weeks.",
+    "content_type": "landing_page",
+    "framework": "pas",
+    "industry": "devops",
+    "source": "CopyForge internal example",
+    "notes": "PAS applied to SRE/DevOps audience. Opens with the 2 AM moment everyone on the team has lived. Agitate: same failure recurs — implies systemic failure, not one-off. Solution: specificity (line, deploy, commit) answers 'but how?' before the reader asks it."
+  },
+  {
+    "text": "The Ridgeline 3 has been on 400-mile thru-hikes, summited at -20°F, and survived a river crossing its owner won't stop talking about.\n\nWe didn't design it for gear reviewers. We designed it for the kind of hiking where your boot failing isn't embarrassing — it's an emergency.\n\nOrder by Thursday. We ship Friday. Break it in over the weekend.",
+    "content_type": "email",
+    "framework": "aida",
+    "industry": "outdoor-gear",
+    "source": "CopyForge internal example",
+    "notes": "AIDA for D2C outdoor gear. Attention: specific, dramatic proof point (400 miles, -20°F). Interest: positions against gear reviewers — signals authenticity to serious hikers. Desire: 'failing isn't embarrassing — it's an emergency' crystallises the stakes. Action: specific deadline creates urgency without a fake countdown timer."
+  },
+  {
+    "text": "Before: Your best candidate completes three rounds, passes the technical screen, and goes silent. You find out two weeks later they took a competing offer the same morning you sent the final-round invite.\n\nAfter: You know where every candidate stands, in real time. Offers go out in 48 hours, not 14 days.\n\nHireSignal eliminates the decision latency that loses top-quartile candidates. The average team cuts time-to-offer by 11 days.",
+    "content_type": "website_hero",
+    "framework": "bab",
+    "industry": "hr-tech",
+    "source": "CopyForge internal example",
+    "notes": "BAB for recruiting software. Before: the ghosting scenario is painfully specific — every hiring manager has lived this exact moment. After: concrete metrics (48 hours vs 14 days). Bridge: names the problem precisely ('decision latency') so it feels like a diagnosis, not a sales pitch."
+  },
+  {
+    "text": "Clause automatically flags non-standard indemnification language, missing limitation-of-liability caps, and jurisdiction clauses your team didn't negotiate [Feature].\n\nThat means your legal team reviews exceptions — not every page of every contract [Advantage].\n\nSenior counsel spends Tuesday morning on strategy, not redlining the same three clauses for the fourteenth time this quarter [Benefit].",
+    "content_type": "ad_copy",
+    "framework": "fab",
+    "industry": "legal-tech",
+    "source": "CopyForge internal example",
+    "notes": "FAB for B2B legal software. Feature is precise (three specific clause types). Advantage shifts the workload description from volume to exception-handling. Benefit is personal and temporal — 'Tuesday morning' grounds the outcome in daily reality. Legal audiences respond to specificity over emotional language."
+  },
+  {
+    "text": "Add 90 minutes of deep sleep — without adding 90 minutes to your night [Promise].\n\nImagine waking up and reaching for your phone not out of habit but because you actually want to start the day. No alarm snooze. No negotiating with yourself to get out of bed [Picture].\n\nIn a double-blind trial of 214 adults, 78% of Somna users reported measurable improvement in sleep quality within 14 nights. Average deep-sleep increase: 47 minutes [Proof].\n\nTry Somna for 30 nights. If you don't sleep better, we refund every cent — and you keep the bottle [Push].",
+    "content_type": "product_page",
+    "framework": "four_ps",
+    "industry": "health",
+    "source": "CopyForge internal example",
+    "notes": "FOUR_PS for a sleep supplement. Promise is specific and counterintuitive (more sleep, same night). Picture uses a single concrete scene rather than a laundry list of benefits — reaching for the phone wanting to start the day. Proof: real trial numbers, not vague endorsements. Push: strong guarantee removes the risk of inaction."
+  },
+  {
+    "text": "You invoice on the 1st. Some clients pay on the 60th.\n\nMeanwhile, payroll is the 15th.\n\nPivot advances 90% of your invoice the same day you issue it. No personal guarantee. No equity. Just your money, when you earned it.",
+    "content_type": "social_post",
+    "framework": "pas",
+    "industry": "fintech",
+    "source": "CopyForge internal example",
+    "notes": "PAS compressed to six sentences for social. Problem: the gap between invoice and payment is instantly recognisable. Agitate: payroll date creates the specific collision — real fear, real number. Solution: three short 'No X' lines address the three objections a skeptical business owner would have in sequence."
+  },
+  {
+    "text": "The average SaaS landing page converts at 2.4%. The top 10% convert at 11.3%.\n\nThe gap isn't design. It isn't traffic quality. It's the first 80 words.\n\nThis post breaks down the exact copy structure used by 23 high-converting SaaS pages — including the one specific sentence type that appears in 91% of the top performers.",
+    "content_type": "blog_intro",
+    "framework": "bab",
+    "industry": "marketing",
+    "source": "CopyForge internal example",
+    "notes": "BAB adapted for blog intro. Before: anchors with the 2.4% benchmark — makes the reader's current situation concrete. After: 11.3% and the implicit promise of reaching it. Bridge: teases the specific mechanism ('first 80 words', '91% of top performers') without revealing it — earns the scroll."
+  },
+  {
+    "text": "You've bought three courses. Done the bootcamp. Built the side project that's been 80% done for eight months [Problem].\n\nEvery week you don't ship, a junior engineer with less knowledge and more momentum gets the job you're qualified for [Amplify].\n\nMarcus was a senior support engineer with no portfolio when he joined Ship It. Ninety days later he had three deployed projects, an offer from a fintech startup, and a 40% salary increase [Story].\n\n'I knew the concepts. Ship It taught me to actually finish things.' — Marcus T., now Senior Engineer at Ledger [Transformation].\n\nShip It includes 12 weeks of project-based curriculum, weekly 1:1 code review, a private alumni network, and a job placement guarantee [Offer].\n\nApplications for the next cohort close Friday. If you're accepted and don't land a role in 6 months, you pay nothing [Response].",
+    "content_type": "product_page",
+    "framework": "pastor",
+    "industry": "education",
+    "source": "CopyForge internal example",
+    "notes": "PASTOR for a developer bootcamp. Problem: 'side project 80% done for eight months' is hyper-specific — every developer reading this has one. Amplify: positions inaction as competitive loss, not personal failure. Story: Marcus is named and specific — company, role, outcome, timeline. Offer: lists every component. Response: the application deadline and guarantee handle the two remaining objections simultaneously."
+  },
+  {
+    "text": "One password you'll actually remember. Zero passwords your team can forget, share, or write on a sticky note.\n\nVaultline gives every employee a single sign-on that works across 400+ tools — and gives your IT team a real-time audit log of every access event.\n\nFree for teams under 10. Setup takes 8 minutes. Your first security audit is already waiting.",
+    "content_type": "ad_copy",
+    "framework": "aida",
+    "industry": "security",
+    "source": "CopyForge internal example",
+    "notes": "AIDA compressed to three paragraphs for display or social ad. Attention: the opening paradox (one/zero) earns a second read. Interest: 400+ tools and audit log speaks to both end-users and IT decision-makers simultaneously. Desire: 'audit is already waiting' creates implied urgency. Action: free tier and 8-minute setup remove the two main reasons not to start today."
+  },
+  {
+    "text": "Every hour your data pipeline is down, your analysts are working from yesterday's numbers — and making today's decisions with them.\n\nFor a company doing $2M a month in revenue, that's a $4,000-per-hour blind spot.\n\nWe've rebuilt data infrastructure for seven Series-B companies in the last 18 months. The median time from diagnosis to stable pipeline: 11 days.\n\nHere is exactly what we would do with yours.",
+    "content_type": "proposal",
+    "framework": "four_ps",
+    "industry": "data-engineering",
+    "source": "CopyForge internal example",
+    "notes": "FOUR_PS for a B2B consulting proposal opener. Promise: pipeline downtime reframed as a decision-quality problem, not a technical one. Picture: $4,000/hour calculation makes the abstract cost real and specific to the prospect's scale. Proof: '7 Series-B companies, 18 months, 11 days' — volume, recency, speed. Push: 'Here is exactly what we would do with yours' — confident, specific, and opens the door to the actual proposal."
+  }
+]
